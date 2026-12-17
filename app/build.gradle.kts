@@ -72,6 +72,7 @@ configure<ApplicationExtension> {
         }
 
         release {
+            signingConfig = signingConfigs.getByName("debug")
             System.getProperty("packageSuffix")?.let { suffix ->
                 applicationIdSuffix = suffix
                 resValue("string", "app_name", "NewPipe $suffix")
